@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="c0184671-e5ba-4b17-b9e8-6129d9368ba0" name="Changes" comment="" />
+    <list default="true" id="c0184671-e5ba-4b17-b9e8-6129d9368ba0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../p-1/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../p-1/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../p-1/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../p-1/main.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -30,7 +36,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "git-widget-placeholder": "main"
+    "git-widget-placeholder": "second"
   }
 }]]></component>
   <component name="SharedIndexes">
